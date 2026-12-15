@@ -1,0 +1,6 @@
+server_id,department,environment,cloud_provider,anomaly_start_date,anomaly_end_date,qualifying_days,avg_cpu_utilization,avg_ram_utilization,avg_active_hours,observed_operating_cost_usd,estimated_carbon_gco2
+SRV-004,Risk,Stage,AWS,01-04-2026,10-04-2026,10,3,25,24,576,33600
+SRV-009,HR,Prod,GCP,01-04-2026,10-04-2026,10,3,25,24,132,18000
+SRV-014,Engineering,Test,Azure,01-04-2026,10-04-2026,10,3,25,24,264,37920
+SRV-019,Finance,Dev,AWS,01-04-2026,10-04-2026,10,3,25,24,708,123120
+SRV-024,Data,Stage,GCP,01-04-2026,10-04-2026,10,3,25,24,1152,94080

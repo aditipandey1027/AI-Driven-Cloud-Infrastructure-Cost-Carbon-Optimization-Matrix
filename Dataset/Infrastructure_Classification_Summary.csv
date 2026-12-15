@@ -1,0 +1,14 @@
+analysis_dimension,dimension_value,total_servers,resource_review,balanced_utilization,high_resource_utilization
+Cloud Provider,AWS,17,2,3,12
+Cloud Provider,Azure,17,1,4,12
+Cloud Provider,GCP,16,1,3,12
+Department,Data,8,0,0,8
+Department,Engineering,9,0,0,9
+Department,Finance,9,2,3,4
+Department,HR,8,1,3,4
+Department,Operations,8,1,4,3
+Department,Risk,8,0,0,8
+Environment,Dev,12,1,4,7
+Environment,Prod,13,3,6,4
+Environment,Stage,12,0,0,12
+Environment,Test,13,0,0,13
