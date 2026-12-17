@@ -2,6 +2,19 @@
 
 An end-to-end cloud infrastructure analytics project focused on identifying cost inefficiencies, analyzing resource utilization, estimating carbon emissions, and generating intelligent investigation recommendations.
 
+## Power BI Dashboard Preview
+
+### 1. Executive Overview
+![Executive Overview](PowerBI/01_Executive_Overview.png)
+
+### 2. AI Recommendation Centre
+![AI Recommendation Centre](PowerBI/02_AI_Recommendation_Centre.png)
+
+### 3. Cost & Carbon Intelligence
+![Cost & Carbon Intelligence](PowerBI/03_Cost_and_Carbon_Intelligence.png)
+
+**Power BI Report:** `PowerBI/Milestone_4_PowerBI_Dashboard.pbix`
+
 ## Project Overview
 
 This project analyzes cloud infrastructure data across AWS, Microsoft Azure, and Google Cloud Platform (GCP). It combines data preparation, PostgreSQL analysis, analytical classification, AI-assisted recommendation logic, and Power BI visualization.
